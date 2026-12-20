@@ -1,3 +1,4 @@
+# One-line sick-day excuse entry.
 import os
 
 
